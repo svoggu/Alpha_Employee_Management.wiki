@@ -13,6 +13,10 @@
 1. has Home, Create Employee, Employee details in navbar
 2. has contact,social media icons, copyright@2022 in footer
 
+# f4-backend
+1. create schema
+2. create connection
+3. create rest api
 
 
 
