@@ -1,3 +1,24 @@
+# Alpha_ Employee_Management_App
+Member name and email 
+Sirisha Voggu (Team Lead)
+svoggu@alphaworks.tech
+
+Member name and email 
+Lielt Tato(Co-team Lead)
+
+Member name and email
+Trish Brown
+tbrown@alphaworks.tech
+
+Member name and email
+Chistopher Landeros 
+clanderos@alphaworks.tech
+
+Member name and email
+Taofeek Badmus
+tabiola@alphaworks.tech
+
+
 # Background:
 This is a web application for employee management, it would have a server client and a database. The programming stack to be used for this project would be the Express, Node.js as the backend framework, the client would be built with vanilla javascript and the UI would be designed using HTML,CSS and Bootstrap. Also, the database would be built with MongoDB.
 
