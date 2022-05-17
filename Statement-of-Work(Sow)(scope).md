@@ -1,7 +1,7 @@
 # Alpha_ Employee_Management_App
 Member name and email 
 Sirisha Voggu (Team Lead)
-svoggu@alphaworks.tech
+sv@gmail.com
 
 Member name and email 
 Lielt Tato(Co-team Lead)
