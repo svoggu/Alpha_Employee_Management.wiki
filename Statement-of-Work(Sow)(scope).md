@@ -18,10 +18,8 @@ Member name and email
 Taofeek Badmus
 tabiola@alphaworks.tech
 
-
 # Background:
 This is a web application for employee management, it would have a server client and a database. The programming stack to be used for this project would be the Express, Node.js as the backend framework, the client would be built with vanilla javascript and the UI would be designed using HTML,CSS and Bootstrap. Also, the database would be built with MongoDB.
-
 
 # CRUD details:
 It follows the CRUD app layout:
@@ -30,18 +28,17 @@ R- read: View the employee profiles
 U- update: Update the employee profiles 
 D- delete: Delete employee profiles
 
-
-
 # f1- employee profiles
-1. A form of the details of the employees to be added
+1. A form for details of the employees to be added
 2. employee details will be saved to db
-   
-  employee:{ firstname,lastname,email,job,department }
+3. send form input values from frontend(Add Employee page) to backend(database).
+   employee:{ firstname,lastname,email,job,department }
 
 # f2-employee details
 1. display employee details in a table format
 2. has edit option to update employee details
 3. has delete option to delete details
+4. fetch input values from backend(database) to frontend(employee-details page)
 
 # f3-create navbar and footer
 1. has Home, Create Employee, Employee details in navbar
