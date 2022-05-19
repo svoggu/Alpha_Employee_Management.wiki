@@ -32,6 +32,7 @@ D- delete: Delete employee profiles
 1. A form for details of the employees to be added
 2. employee details will be saved to db
 3. send form input values from frontend(Add Employee page) to backend(database).
+
    employee:{ firstname,lastname,email,job,department }
 
 # f2-employee details
