@@ -50,6 +50,10 @@ D- delete: Delete employee profiles
 2. create connection
 3. create rest api
 
+# f5-User
+1. create signup model, api, and UI
+2. create login model and api,and UI
+
 
 
 
