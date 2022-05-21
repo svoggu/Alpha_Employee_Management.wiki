@@ -9,3 +9,5 @@ This is the overall design of Employee Management
 # 3. Display Employee Details design
 ![Screenshot from 2022-05-10 22-21-55](https://user-images.githubusercontent.com/88691846/167775875-0f2b4eb4-7e5d-440b-9a38-f5af41638c0e.png)
 
+# 4. Display Login design
+![Screenshot from 2022-05-21 14-00-38](https://user-images.githubusercontent.com/88691846/169668873-3376d513-d88f-49b3-8c93-78a69aacf67b.png)
