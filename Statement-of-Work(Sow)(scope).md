@@ -42,7 +42,7 @@ D- delete: Delete employee profiles
 4. fetch input values from backend(database) to frontend(employee-details page)
 
 # f3-create navbar and footer
-1. has Home, Create Employee, Employee details in navbar
+1. has Home, Create Employee, Employee details, Sign Up, Login in navbar
 2. has contact,social media icons, copyright@2022 in footer
 
 # f4-backend
